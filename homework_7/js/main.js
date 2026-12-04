@@ -7,7 +7,7 @@ const todoKeys = {
 };
 
 let todos = [];
-const errTodoNotFound = (todoId) => `Todo with id ${todoId} not found`;
+const errTodoNotFound = (id) => `Todo with id ${id} not found`;
 
 const getNewTodoId = (todos) =>
   todos.reduce((maxId, todo) => Math.max(maxId, todo[todoKeys.id]), 0) + 1;
@@ -25,7 +25,7 @@ const createTodo = (todos, text) => {
 const completeTodoById = (todos, id) => {
   const todo = todos.find((item) => item[todoKeys.id] === id);
   if (todo === undefined) {
-    console.error(errTodoNotFound(todoId));
+    console.error(errTodoNotFound(id));
     return null;
   }
   if (todo[todoKeys.is_completed] === false) {
@@ -41,7 +41,7 @@ const completeTodoById = (todos, id) => {
 const deleteTodoById = (todos, id) => {
   const todoIndex = todos.findIndex((item) => item[todoKeys.id] === id);
   if (todoIndex === -1) {
-    console.error(errTodoNotFound(todoId));
+    console.error(errTodoNotFound(id));
     return todos;
   }
   todos.splice(todoIndex, 1);
