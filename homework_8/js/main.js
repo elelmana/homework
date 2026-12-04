@@ -76,11 +76,10 @@ function createTodoElement(text) {
   todoItem.insertAdjacentElement("beforeend", todoActions);
   todoActions.insertAdjacentElement("afterbegin", buttonComplete);
   todoActions.insertAdjacentElement("beforeend", buttonDelete);
-  return todoItem
+  todosList.insertAdjacentElement("beforeend", todoItem);
 }
 
 function handleCreateTodo(todos, text) {
-  const todo = createTodo(todos,text)
-  const todoElement = createTodoElement(text)
-  todosElement.prepend(todoElement)
+  createTodo(todos,text)
+  createTodoElement(text)
 }
