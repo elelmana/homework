@@ -32,6 +32,12 @@
     gap: 10px;
   }
 }
+.news__card--invisible {
+  display: none;
+}
+.news__card--visible {
+  display: block;
+}
 
 @media (width <= 576px) {
   .news__card:nth-child(3) {

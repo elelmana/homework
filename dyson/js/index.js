@@ -2,7 +2,10 @@ import BurgerMenu from "./burger.js";
 import "./show-more.js";
 import { offerSlider } from "./offer-slider.js";
 import { initialCardCounters } from "./offer-card-counter.js";
-import "./offer-filter.js";
+import { offerFilter } from "./offer-filter.js";
+// import "./reviews__show-more.js"
+import { initialButtonMore } from "./reviews__show-more.js";
+import { initialButtonMoreNews } from "./news__show-more.js";
 
 try {
   new BurgerMenu({
@@ -20,8 +23,11 @@ try {
     BREAKPOINT: 992,
     MAIN: "main",
   });
-  offerSlider();
+  const swiper = offerSlider();
+  offerFilter(swiper)
   initialCardCounters();
+  initialButtonMore();
+  initialButtonMoreNews();
 } catch (error) {
   console.error(error);
 }

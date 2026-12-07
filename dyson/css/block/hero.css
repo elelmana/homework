@@ -68,11 +68,11 @@
   z-index: var(--layer-1);
   position: absolute;
   bottom: 0;
-  right: -50px;
-  width: clamp(17.5rem, -9.327rem + 74.52vw, 46.563rem);
-  -webkit-transform: translateY(clamp(0%, (100vw - 768px) * -0.2, 15%));
+  right: -10px;
+  width: clamp(17.5rem, -2.816rem + 56.43vw, 46.563rem);
+  /* -webkit-transform: translateY(clamp(0%, (100vw - 768px) * -0.2, 15%));
       -ms-transform: translateY(clamp(0%, (100vw - 768px) * -0.2, 15%));
-          transform: translateY(clamp(0%, (100vw - 768px) * -0.2, 15%));
+          transform: translateY(clamp(0%, (100vw - 768px) * -0.2, 15%)); */
   height: auto;
   pointer-events: none;
 }
@@ -83,7 +83,7 @@
 }
 @media (width <= 576px) {
   .hero__img {
-    left: 160px;
+    left: 190px;
   }
 }
 @media (width <= 375px) {

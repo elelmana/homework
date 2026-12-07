@@ -99,6 +99,13 @@
   padding: clamp(20px, 0.096rem + 3.21vw, 40px) 0;
 }
 
+.reviews__person--invisible {
+  display: none;
+}
+.rewiews__person--visible {
+  display: grid;
+}
+
 @media (width <= 992px) {
   .reviews__person {
     -ms-grid-columns: 180px auto 100px;
@@ -165,11 +172,12 @@
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
+  flex-wrap: wrap;
   gap: clamp(20px, 0.048rem + 1.6vw, 10px);
   margin-bottom: 10px;
 }
 
-.reviews__person-feedback-img img {
+.feedback-img {
   border-radius: 3px;
   /* min-width 576 max-width 1200 */
   max-width: clamp(80px, 4.135rem + 2.4vw, 95px);
@@ -177,9 +185,17 @@
 }
 
 @media (width <= 768px) {
-  .reviews__person-feedback-img img {
+  .feedback-img {
     border-radius: 1px;
   }
+}
+
+.feedback-img--invisible {
+  display: none;
+}
+
+.feedback-img--visible {
+  display: block;
 }
 
 .reviews__person-feedback-link {

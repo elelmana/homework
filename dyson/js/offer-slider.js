@@ -1,6 +1,6 @@
 export const offerSlider = () => {
   const pageHumber = document.querySelector(".offer__page--counter")
-  new Swiper(".offer__slider", {
+  const swiper = new Swiper(".offer__slider", {
     slidesPerView: "auto", //чтобы первый слайд всегда было видно
     centeredSlides: true, // на всякий случай центрировать слайд
     mousewheel: {
@@ -17,6 +17,8 @@ export const offerSlider = () => {
       },
     },
   });
+
+  return swiper
 };
 
 
