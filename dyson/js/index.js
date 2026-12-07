@@ -1,7 +1,8 @@
 import BurgerMenu from "./burger.js";
 import "./show-more.js";
-import { offerSlider,  } from "./offer-slider.js";
+import { offerSlider } from "./offer-slider.js";
 import { initialCardCounters } from "./offer-card-counter.js";
+import "./offer-filter.js";
 
 try {
   new BurgerMenu({

@@ -1,5 +1,3 @@
-import { initialFilter } from "./offer-filter";
-
 export const offerSlider = () => {
   const pageHumber = document.querySelector(".offer__page--counter")
   new Swiper(".offer__slider", {
