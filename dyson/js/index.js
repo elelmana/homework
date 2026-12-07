@@ -1,4 +1,7 @@
 import BurgerMenu from "./burger.js";
+import "./show-more.js";
+import { offerSlider,  } from "./offer-slider.js";
+import { initialCardCounters } from "./offer-card-counter.js";
 
 try {
   new BurgerMenu({
@@ -16,6 +19,8 @@ try {
     BREAKPOINT: 992,
     MAIN: "main",
   });
+  offerSlider();
+  initialCardCounters();
 } catch (error) {
   console.error(error);
 }

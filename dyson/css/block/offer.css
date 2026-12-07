@@ -39,6 +39,14 @@
   gap: clamp(8px, -0.192rem + 1.92vw, 20px);
 }
 
+.offer__hint-item-more {
+  display: none;
+}
+
+.item--visible {
+  display: list-item
+}
+
 .offer__hint-button {
   /* min-width 768 max-width 1200px */
   font-size: clamp(12px, 0.083rem + 1.39vw, 18px);
@@ -60,12 +68,6 @@
   }
 }
 
-@media (width <= 768px) {
-  .offer__hint-list li:last-child {
-    display: none;
-  }
-}
-
 .offer__button-more {
   -ms-flex-item-align: start;
   align-self: flex-start;
@@ -80,6 +82,7 @@
   margin-bottom: 40px;
   justify-self: flex-end;
   position: relative;
+  z-index: var(--layer-2);
 }
 
 .offer__filter[open] .offer__summary-icon {
@@ -132,9 +135,26 @@
   border-top: none;
 }
 
+.offer__filter-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.filter-item-check {
+  display: none;
+}
+
+.check--active {
+  display: inline-block;
+}
+
 .offer__filter-buttton {
+  text-align: left;
   font-size: clamp(12px, 0.404rem + 0.96vw, 18px);
 }
+
+
 
 .offer__card {
   display: -ms-grid;
